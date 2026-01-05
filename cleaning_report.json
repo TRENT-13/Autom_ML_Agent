@@ -1,0 +1,46 @@
+{
+  "summary": "The dataset was inspected and found to be complete with no missing values. No cleaning actions were necessary.",
+  "findings": {
+    "shape": {
+      "rows": 3000,
+      "columns": 12
+    },
+    "data_types": {
+      "year": "int64",
+      "age": "int64",
+      "sex": "object",
+      "maritl": "object",
+      "race": "object",
+      "education": "object",
+      "region": "object",
+      "jobclass": "object",
+      "health": "object",
+      "health_ins": "object",
+      "logwage": "float64",
+      "wage": "float64"
+    },
+    "null_counts": {
+      "year": 0,
+      "age": 0,
+      "sex": 0,
+      "maritl": 0,
+      "race": 0,
+      "education": 0,
+      "region": 0,
+      "jobclass": 0,
+      "health": 0,
+      "health_ins": 0,
+      "logwage": 0,
+      "wage": 0
+    }
+  },
+  "actions": {
+    "columns_dropped": [],
+    "columns_imputed": []
+  },
+  "final_shape": {
+    "rows": 3000,
+    "columns": 12
+  },
+  "notes": "The dataset is clean and ready for further analysis or modeling."
+}
